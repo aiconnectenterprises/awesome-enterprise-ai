@@ -61,6 +61,7 @@ Enterprise AI teams need more than models. They need governance that satisfies r
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix) - Open-source tool for tracing, evaluating and troubleshooting LLM applications.
 - [Langfuse](https://github.com/langfuse/langfuse) - Open-source LLM engineering platform for tracing, evaluation and prompt management.
 - [OpenLLMetry](https://github.com/traceloop/openllmetry) - Open-source OpenTelemetry instrumentation for LLM providers, vector databases and agent frameworks.
+- [NeoMundi Python SDK](https://github.com/neomundi-io/neomundi-python-sdk) - Instruments AI interactions, returns behavior measurements and provides an observation ID for requesting signed evidence.
 - [Data Observability vs. AI Observability for Scalable AI](https://aiconnect.enterprises/magazine/data-observability-vs-ai-observability-model-drift-inference-tables/) - AI Enterprise Magazine article on how the two disciplines differ and overlap.
 
 ## AI security
